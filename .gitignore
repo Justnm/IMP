@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+backend/vendor/
+backend/node_modules/
+backend/storage/
+backend/bootstrap/cache/
+frontend/node_modules/
+.env
+backend/.env
+.DS_Store
+.idea/
